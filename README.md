@@ -35,4 +35,4 @@ Ben Isai Diaz Diaz - BenElProgra
 Saul Emiliano Servin Morales - SaulServin
 
 # Enlace a prototipos de alta fidelidad
-https://www.figma.com/design/KcDSv1qSHSNdwJjW5PNOoF/Untitled?node-id=0-1&p=f&t=czI4co4sH8j25mBQ-0
+https://www.figma.com/design/KcDSv1qSHSNdwJjW5PNOoF/Prototipos-ATE-2?node-id=0-1&t=czI4co4sH8j25mBQ-1
