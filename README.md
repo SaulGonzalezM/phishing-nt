@@ -9,8 +9,6 @@ El phishing es un tipo de ciberataque en el que los atacantes se hacen pasar por
 Este ciberataque afecta a cualquier tipo de usuario gracias al uso de diferentes técnicas de ingeniería social diseñadas cuidadosamente para poder imitar tonos o estilos de comunicación legítimos para el envío de mensajes con asuntos urgentes, para poder generar emociones fuertes a un usuario.
 El objetivo de la pagina es ayudar a los usuarios a evitar a caer en este ciberataque, analizando direcciones URL's y correos electrónicos para indicar si es una fuente confiable o si es mejorar ignorar, además promovemos la colaboración entre la comunidad mediante un foro comunitario para compartir información sobre el phishing y un foro con información general.
 
-
-
 # Funcionalidades principales
 - Detección y análisis del riesgo de phishing dentro de correos electrónicos y URLs, mediante modelos contextuales de análisis con contexto profundo en el tema, con un resultado explicativo respecto a la veracidad del correo o URL.
 - Gestión de foro comunitario dentro de la página, con manejo de la publicación, almacenamiento y clasificación de hallazgos.
