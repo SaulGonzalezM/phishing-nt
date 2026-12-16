@@ -1,12 +1,8 @@
 # phishingn't
 Proyecto para la materia "Tecnologias Emergentes para el Desarrollo de Soluciones". Proyecto para detectar phishing a partir de direcciones o correos electrónicos.
 
-
-
 # Nombre y descripcion del proyecto
 "Phishingn't" es una pagina web encargada de analizar direcciones URL y correos electronicos con la finalidad de detectar phishing, mediante el uso de inteligencia artificiales condicionadas se realizan análisis sobre las entradas de los usuarios y revisa que tan probable la entrada sea un phishing, despues de obtener el resultado, se le explica al usuario como se llego a la conclusion que la IA expuso.
-
-
 
 # Problemática y objetivo
 El phishing es un tipo de ciberataque en el que los atacantes se hacen pasar por empresas o individuos legítimos mediante sitios de internet o medios digitales de comunicación para robar información confidencial, con el fin de engañar a víctimas desprevenidas para que realicen una acción específica, como hacer clic en enlaces maliciosos, descargar archivos dañinos o compartir información privada.
@@ -21,22 +17,16 @@ El objetivo de la pagina es ayudar a los usuarios a evitar a caer en este cibera
 - Gestión de contenido educativo sobre ciberseguridad, para la consulta de usuarios interesados en el tema.
 - Recepción y gestión de reportes de errores o sugerencias.
 
-
-
 # Stack tecnologico seleccionado
 ## Front-End
 - React / Next.js
 - TypeScript
 - Tailwind CSS
   
-
-
 ## Back-End
 - Phyton + FastApi
 - PostgreSQL
 - Redis
-
-
 
 # Arquitectura del sistema
 ## Diagrama conceptual
@@ -55,15 +45,10 @@ El objetivo de la pagina es ayudar a los usuarios a evitar a caer en este cibera
 ![Diagrama de despliegue](./imagenes/Diagrama%20de%20flujo%20de%20datos.png)
 
 
-
-
 # Integrantes y usuarios de GitHub
 - Oscar Saul Gonzalez Mendez - SaulGonzalezM
 - Ben Isai Diaz Diaz - BenElProgra
 - Saul Emiliano Servin Morales - SaulServin
-
-
-
 
 # Enlace a prototipos de alta fidelidad
 https://www.figma.com/design/KcDSv1qSHSNdwJjW5PNOoF/Prototipos-ATE-2?node-id=0-1&t=czI4co4sH8j25mBQ-1
